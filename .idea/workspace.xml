@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="178039b8-a895-4fe1-962d-3da83306a398" name="Changes" comment="1">
+      <change afterPath="$PROJECT_DIR$/Tests/test_ch.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tests/test_chat.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tests/test_chat_korsina.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dictionaries/project.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dictionaries/project.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pages/Add_To_Cart_api.py" beforeDir="false" afterPath="$PROJECT_DIR$/Pages/Add_To_Cart_api.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pages/Add_To_Cart_ui.py" beforeDir="false" afterPath="$PROJECT_DIR$/Pages/Add_To_Cart_ui.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pages/Delete_From_Cart_api.py" beforeDir="false" afterPath="$PROJECT_DIR$/Pages/Delete_From_Cart_api.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pages/Search_By_Author_ui.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pages/Search_By_Title_ui.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pages/Send_Empty_Post_Request_api.py" beforeDir="false" afterPath="$PROJECT_DIR$/Pages/Send_Empty_Post_Request_api.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pages/Update_cart_api.py" beforeDir="false" afterPath="$PROJECT_DIR$/Pages/Update_cart_api.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pages/Wrong_Add_To_Cart_api.py" beforeDir="false" afterPath="$PROJECT_DIR$/Pages/Wrong_Add_To_Cart_api.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pages/constants.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Pages/mainpage.py" beforeDir="false" afterPath="$PROJECT_DIR$/Pages/mainpage.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tests/constants.py" beforeDir="false" afterPath="$PROJECT_DIR$/Tests/constants.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tests/test_api.py" beforeDir="false" afterPath="$PROJECT_DIR$/Tests/test_api.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tests/test_ui.py" beforeDir="false" afterPath="$PROJECT_DIR$/Tests/test_ui.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ttanyafeya&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ttanyafeya/Diplom.git&quot;,
+    &quot;accountId&quot;: &quot;97732041-eefc-4af5-be1c-5fb04bf40bc9&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/requirements.txt" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3CDYeTEI7X7EwBQypaTzzZ92ATQ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests for Tests.testUi.test.executor": "Run",
+    "Python tests.Python tests for Tests.test_api.test_add_product_to_cart.executor": "Run",
+    "Python tests.Python tests for Tests.test_api.test_delete_product_from_cart.executor": "Run",
+    "Python tests.Python tests for Tests.test_api.test_edit_cart.executor": "Run",
+    "Python tests.Python tests for Tests.test_ch.test_add_product_to_cart.executor": "Run",
+    "Python tests.Python tests for Tests.test_ch.test_search_by_phrase.executor": "Run",
+    "Python tests.Python tests for Tests.test_chat.TestCartAPI.executor": "Run",
+    "Python tests.Python tests for Tests.test_chat.TestCartAPI.test_add_product_to_cart.executor": "Run",
+    "Python tests.Python tests for Tests.test_chat.test_search_by_author.executor": "Run",
+    "Python tests.Python tests for Tests.test_chat.test_search_by_book_title.executor": "Run",
+    "Python tests.Python tests for Tests.test_chat.test_search_by_phrase.executor": "Run",
+    "Python tests.Python tests for Tests.test_chat.test_search_clear_and_search_again.executor": "Run",
+    "Python tests.Python tests for Tests.test_chat.test_search_no_results.executor": "Run",
+    "Python tests.Python tests for Tests.test_chat_korsina.test_add_to_cart_after_search.executor": "Run",
+    "Python tests.Python tests for Tests.test_ui.test.executor": "Run",
+    "Python tests.Python tests for Tests.test_ui.test_add_to_card.executor": "Run",
+    "Python tests.Python tests for Tests.test_ui.test_delete_from_card.executor": "Run",
+    "Python tests.Python tests for Tests.test_ui.test_mixed_request.executor": "Run",
+    "Python tests.Python tests for Tests.test_ui.test_search_by_author.executor": "Run",
+    "Python tests.Python tests for Tests.test_ui.test_wrong_author.executor": "Run",
+    "Python tests.Python tests for test_ch.test_add_product_to_cart.executor": "Run",
+    "Python tests.Python tests for test_chat_korsina.test_add_multiple_books_to_cart.executor": "Run",
+    "Python tests.Python tests for test_chat_korsina.test_add_to_cart.executor": "Run",
+    "Python tests.Python tests for test_chat_korsina.test_add_to_cart_after_search.executor": "Run",
+    "Python tests.Python tests for test_chat_korsina.test_add_to_cart_button_sequence.executor": "Run",
+    "Python tests.Python tests for test_chat_korsina.test_add_to_cart_with_checkout.executor": "Run",
+    "Python tests.Python tests for test_chat_korsina.test_add_to_cart_with_checkout_button.executor": "Run",
+    "Python tests.Python tests for test_chat_korsina.test_checkout_button_sequence.executor": "Run",
+    "Python tests.Python tests for test_chat_korsina.test_search_nonexistent_book.executor": "Run",
+    "Python tests.Python tests in test_api.py.executor": "Run",
+    "Python tests.Python tests in test_chat.py.executor": "Run",
+    "Python tests.Python tests in test_chat_korsina.py.executor": "Run",
+    "Python tests.Python tests in test_ui.py.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "#1 on V__2",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/ttany/Diplom/Diplom/Pages",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\ttany\Diplom\Diplom\Pages" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ttany\Diplom\Diplom\Tests" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python tests.Python tests for Tests.test_chat_korsina.test_add_to_cart_after_search">
+    <configuration name="Python tests for Tests.test_chat_korsina" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Diplom" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;Tests.test_chat_korsina&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for Tests.test_chat_korsina" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Diplom" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;Tests.test_chat_korsina&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for Tests.test_chat_korsina" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Diplom" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;Tests.test_chat_korsina&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for Tests.test_chat_korsina.test_add_to_cart_after_search" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Diplom" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;Tests.test_chat_korsina.test_add_to_cart_after_search&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for Tests.test_chat_korsina.test_add_to_cart_button_sequence" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Diplom" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;Tests.test_chat_korsina.test_add_to_cart_button_sequence&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for test_chat_korsina.test_add_to_cart_with_checkout" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Diplom" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_chat_korsina.test_add_to_cart_with_checkout&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for test_chat_korsina.test_add_to_cart_with_checkout_button" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Diplom" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_chat_korsina.test_add_to_cart_with_checkout_button&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python tests.Python tests for Tests.test_chat_korsina.test_add_to_cart_after_search" />
+        <item itemvalue="Python tests.Python tests for Tests.test_chat_korsina.test_add_to_cart_button_sequence" />
+        <item itemvalue="Python tests.Python tests for Tests.test_chat_korsina" />
+        <item itemvalue="Python tests.Python tests for Tests.test_chat_korsina" />
+        <item itemvalue="Python tests.Python tests for Tests.test_chat_korsina" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-b3d66beaba9a-c6efb3732140-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26199.168" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="178039b8-a895-4fe1-962d-3da83306a398" name="Changes" comment="" />
+      <created>1775921704715</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775921704715</updated>
+    </task>
+    <task id="LOCAL-00001" summary="1">
+      <option name="closed" value="true" />
+      <created>1776009002316</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1776009002316</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="1" />
+    <option name="LAST_COMMIT_MESSAGE" value="1" />
+  </component>
+</project>
