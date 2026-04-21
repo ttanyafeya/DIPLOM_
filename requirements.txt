@@ -1,0 +1,7 @@
+webdriver-manager
+requests==2.33.1
+selenium==4.43.0
+pytest==9.0.3
+allure-pytest==2.15.3
+allure-python-commons==2.15.3
+psycopg2-binary==2.9.12
